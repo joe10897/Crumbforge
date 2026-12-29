@@ -8,7 +8,14 @@ version = "0.1.0"
 description = "Search for ultra-compact classifier programs (a few hundred bytes, weights included)"
 readme = "README.md"
 requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "joe10897" }]
+keywords = ["mnist", "code-golf", "tiny-ml", "model-compression", "evolutionary-algorithm"]
 dependencies = ["numpy"]
+
+[project.urls]
+Homepage = "https://github.com/joe10897/Crumbforge"
+Repository = "https://github.com/joe10897/Crumbforge"
 
 [project.scripts]
 crumbforge = "crumbforge.cli:main"

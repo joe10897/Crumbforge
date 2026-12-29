@@ -1,0 +1,33 @@
+pool: previous best val 89.45
+seed 0 mut 0.02 snap=True val 89.4 (43s)
+seed 1 mut 0.03 snap=False val 84.35 (47s)
+seed 2 mut 0.05 snap=True val 88.12 (53s)
+seed 3 mut 0.02 snap=False val 73.83 (46s)
+seed 4 mut 0.03 snap=True val 89.73 (52s)
+seed 5 mut 0.05 snap=False val 74.1 (50s)
+seed 6 mut 0.02 snap=True val 89.7 (42s)
+seed 7 mut 0.03 snap=False val 74.07 (47s)
+seed 8 mut 0.05 snap=True val 87.87 (43s)
+seed 9 mut 0.02 snap=False val 66.95 (37s)
+seed 10 mut 0.03 snap=True val 91.05 (38s)
+seed 11 mut 0.05 snap=False val 79.84 (47s)
+
+val ranking: [(10, 91.05), (4, 89.73), (6, 89.7), ('benchmark', 89.45), (0, 89.4), (2, 88.12), (8, 87.87), (1, 84.35), (11, 79.84), (5, 74.1), (7, 74.07), (3, 73.83), (9, 66.95)]
+hill round 1: changed 1, train 91.46%
+hill round 2: changed 1, train 91.48%
+hill round 3: changed 0, train 91.48%
+polished seed 10: val 91.4
+hill round 1: changed 3, train 90.20%
+hill round 2: changed 1, train 90.27%
+hill round 3: changed 0, train 90.27%
+polished seed 4: val 89.86
+hill round 1: changed 10, train 90.51%
+hill round 2: changed 5, train 90.75%
+hill round 3: changed 3, train 90.81%
+hill round 4: changed 0, train 90.81%
+polished seed 6: val 90.62
+
+RESULT {"selected_seed": 10, "bytes": 154, "val_acc": 91.4, "test_acc": 91.77, "test_shift1px": 86.83, "test_shift3px": 48.54, "pool_val": [91.4, 90.62, 89.86, 89.45, 89.4, 88.12, 87.87, 84.35, 79.84, 74.1, 74.07, 73.83, 66.95]}
+from numpy import*
+d=gradient
+p=argmin([*b"K(AtD&hE>Vy-raj$_ZT|JI`xvGcd,KH+y|#sNfw;ixF}jH-d,W>qQ~mzP"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])

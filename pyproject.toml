@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crumbforge"
+version = "0.1.0"
+description = "Search for ultra-compact classifier programs (a few hundred bytes, weights included)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy"]
+
+[project.scripts]
+crumbforge = "crumbforge.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

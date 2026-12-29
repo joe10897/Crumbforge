@@ -1,0 +1,20 @@
+current best on new val (train[50000:]): 91.52
+ceiling val: 96.66
+restart0-magnitude: val 89.28 (69s)
+restart1-direction: val 89.84 (98s)
+restart2-magnitude: val 88.79 (100s)
+restart3-direction: val 89.58 (87s)
+restart4-magnitude: val 89.09 (98s)
+restart5-direction: val 88.2 (69s)
+parents: [('current-best', 91.52), ('bigfit-restart1-direction', 89.84), ('bigfit-restart3-direction', 89.58), ('bigfit-restart0-magnitude', 89.28), ('bigfit-restart4-magnitude', 89.09), ('bigfit-restart2-magnitude', 88.79)]
+cross0: val 91.53 (100s)
+cross1: val 91.41 (91s)
+cross2: val 91.65 (81s)
+cross3: val 91.21 (82s)
+
+val ranking: [('bigfit-cross2', 91.65), ('bigfit-cross0', 91.53), ('current-best', 91.52), ('bigfit-cross1', 91.41), ('bigfit-cross3', 91.21), ('bigfit-restart1-direction', 89.84), ('bigfit-restart3-direction', 89.58), ('bigfit-restart0-magnitude', 89.28)]
+
+RESULT {"selected": "bigfit-cross2", "bytes": 154, "val_acc_new_slice": 91.65, "test_acc": 91.93, "test_shift1px": 88.49, "test_shift3px": 51.74}
+from numpy import*
+d=gradient
+p=argmin([*b"K(AtD+hE>?y-raj$_ZT|JI@xvGcU,KH+yq0sNfw;ixF}jh-d,W>qQ~mzP"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])

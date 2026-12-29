@@ -1,0 +1,119 @@
+[
+  {
+    "seed": "benchmark",
+    "val_acc": 89.45,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\" tjt&?h$*9M-ra<71ro&tI*WvGJ|kKH+yQ]s%fwF)o`_k8}q,W%q;~@zP\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])",
+    "polished": true
+  },
+  {
+    "seed": 0,
+    "mutation": 0.02,
+    "snap_seeded": true,
+    "val_acc": 89.4,
+    "seconds": 43.1,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"@:v5QFh@1YzWrajp_JZ@uO{XmGREkXp y|'sBrwF_b@RzGPR,Wam;~uzP\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])",
+    "polished": false
+  },
+  {
+    "seed": 1,
+    "mutation": 0.03,
+    "snap_seeded": false,
+    "val_acc": 84.35,
+    "seconds": 47.5,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"|PWt6En?SfrFiy<o_Jq&nte@Jhc76]7rd1yo|zO;yd6~ffK1Q)<=;F(% \"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])",
+    "polished": false
+  },
+  {
+    "seed": 2,
+    "mutation": 0.05,
+    "snap_seeded": true,
+    "val_acc": 88.12,
+    "seconds": 53.1,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"@fvu(dhN*9zOrazyVIlFJZ*XvG$jbDHX$:Ws$ewRbT`R@x-R,-ar!~lzP\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])",
+    "polished": false
+  },
+  {
+    "seed": 3,
+    "mutation": 0.02,
+    "snap_seeded": false,
+    "val_acc": 73.83,
+    "seconds": 46.0,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"Ka9t?LP$*YU=gM<;_JUT0OXi#nE78Os}yuR7~MU;CCAl>HO9^)#*hCT0#\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])",
+    "polished": false
+  },
+  {
+    "seed": 4,
+    "mutation": 0.03,
+    "snap_seeded": true,
+    "val_acc": 89.86,
+    "seconds": 52.0,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"@/vir:hIEqz-r|y/_Zx@JIv#vGrEQKp+ya`z@}wFTl`JsQ}R,WAR;~@zP\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])",
+    "polished": true,
+    "polish_seconds": 30.8
+  },
+  {
+    "seed": 5,
+    "mutation": 0.05,
+    "snap_seeded": false,
+    "val_acc": 74.1,
+    "seconds": 49.6,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"dwaRL;*D(9$Dryyo6QhEmD6]`fe3-WDq.Y[s.1t6Sb1:8pCEQlB^H?M)A\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])",
+    "polished": false
+  },
+  {
+    "seed": 6,
+    "mutation": 0.02,
+    "snap_seeded": true,
+    "val_acc": 90.62,
+    "seconds": 42.5,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"Ktva&?hE*1yWraj/_ZwBnI.xmG'd?OpXy0Rs%fw19u qMG}q@Wa]!~uzP\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])",
+    "polished": true,
+    "polish_seconds": 40.9
+  },
+  {
+    "seed": 7,
+    "mutation": 0.03,
+    "snap_seeded": false,
+    "val_acc": 74.07,
+    "seconds": 47.2,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"}+sJDDTZ_syDQJ{F:JueuN||Co(|sD+io949S@*&$VPC7G~r2AW[;Au)a\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])",
+    "polished": false
+  },
+  {
+    "seed": 8,
+    "mutation": 0.05,
+    "snap_seeded": true,
+    "val_acc": 87.87,
+    "seconds": 42.6,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"@vTt'?h-AfJ-rayF_Z}NJIk'!GcEk]HPB4Wscr}U<M m7xO],lav!~uzP\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])",
+    "polished": false
+  },
+  {
+    "seed": 9,
+    "mutation": 0.02,
+    "snap_seeded": false,
+    "val_acc": 66.95,
+    "seconds": 36.6,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"!hvm91A~?uinXayjt<oeSO@I-U?d>THi$wSp<T|6a*O5U*#f:-[tUDP~w\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])",
+    "polished": false
+  },
+  {
+    "seed": 10,
+    "mutation": 0.03,
+    "snap_seeded": true,
+    "val_acc": 91.4,
+    "seconds": 38.2,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"K(AtD&hE>Vy-raj$_ZT|JI`xvGcd,KH+y|#sNfw;ixF}jH-d,W>qQ~mzP\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])",
+    "polished": true,
+    "polish_seconds": 31.8
+  },
+  {
+    "seed": 11,
+    "mutation": 0.05,
+    "snap_seeded": false,
+    "val_acc": 79.84,
+    "seconds": 46.5,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"@YC#&d*E:?y-gfrF*J$;z!&#S;cd^Jsr3Q^MTGW6X*PSQ8#y^O_Ru%pz{\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])",
+    "polished": false
+  }
+]

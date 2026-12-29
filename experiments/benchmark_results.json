@@ -1,0 +1,62 @@
+[
+  {
+    "dataset": "mnist",
+    "generator": "pow",
+    "transform": "grad2",
+    "features": 57,
+    "evolve_generations": 60,
+    "bytes": 154,
+    "ceiling_val": 96.19,
+    "val_acc": 89.45,
+    "test_acc": 89.0,
+    "seconds": 129.3,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\" tjt&?h$*9M-ra<71ro&tI*WvGJ|kKH+yQ]s%fwF)o`_k8}q,W%q;~@zP\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])",
+    "test_shift1px": 84.03,
+    "test_shift3px": 47.18
+  },
+  {
+    "dataset": "mnist",
+    "generator": "mod89",
+    "transform": "grad2",
+    "features": 57,
+    "evolve_generations": 60,
+    "bytes": 161,
+    "ceiling_val": 96.19,
+    "val_acc": 90.64,
+    "test_acc": 90.23,
+    "seconds": 139.0,
+    "program": "from numpy import*\nd=gradient\np=argmin(([*b\"V+P<3N2/TFr5/^)A0eea<?UXlS4L0lL33NOG.<K:e]VqtSOgGPt6LA}xA\"]*c_[11:21]%89-44)@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])",
+    "test_shift1px": 86.1,
+    "test_shift3px": 49.29
+  },
+  {
+    "dataset": "fashion",
+    "generator": "pow",
+    "transform": "grad2",
+    "features": 57,
+    "evolve_generations": 60,
+    "bytes": 154,
+    "ceiling_val": 80.4,
+    "val_acc": 65.62,
+    "test_acc": 65.95,
+    "seconds": 126.4,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"x @bd$$v[$TW[``v=sdY@6_)[|07MdWkSF- Xw}Y!a[;%orv(B5qO9vIl\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])",
+    "test_shift1px": 63.6,
+    "test_shift3px": 52.84
+  },
+  {
+    "dataset": "mnist",
+    "generator": "pow",
+    "transform": "grad2",
+    "features": 100,
+    "evolve_generations": 60,
+    "bytes": 198,
+    "ceiling_val": 96.72,
+    "val_acc": 92.36,
+    "test_acc": 93.11,
+    "seconds": 227.8,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"`  a&]hE*Qa-raj%_ZmFZIvXvxq<tKsqoj-s vwFJu`W@G)R+Oh}!x@.`fu,z GK+zjp|bKazE bFv@`FCxT @l.$Ubj t@t@@aL\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:100])",
+    "test_shift1px": 89.7,
+    "test_shift3px": 52.46
+  }
+]

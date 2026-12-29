@@ -1,0 +1,199 @@
+
+=== mnist pow k=32 ===
+evolve gen 0: best train-subset 48.10% median 17.77%
+evolve gen 25: best train-subset 70.87% median 64.92%
+evolve gen 50: best train-subset 75.27% median 69.83%
+evolve gen 75: best train-subset 75.80% median 66.92%
+evolve gen 100: best train-subset 76.47% median 66.05%
+evolve gen 125: best train-subset 76.87% median 69.03%
+evolve gen 150: best train-subset 77.20% median 71.12%
+evolve gen 175: best train-subset 77.20% median 69.13%
+evolve gen 176: stagnation injection
+evolve gen 199: best train-subset 77.20% median 70.22%
+hill round 1: changed 3, train 76.93%
+hill round 2: changed 1, train 77.08%
+hill round 3: changed 0, train 77.08%
+{"dataset": "mnist", "generator": "pow", "transform": "grad2", "features": 32, "bytes": 129, "ceiling_val": 94.05, "val_acc": 76.91, "test_acc": 77.34, "test_shift1px": 69.5, "test_shift3px": 37.67, "seconds": 66.2}
+
+=== mnist pow k=57 ===
+evolve gen 0: best train-subset 37.30% median 11.85%
+evolve gen 25: best train-subset 77.30% median 66.35%
+evolve gen 50: best train-subset 81.50% median 70.70%
+evolve gen 75: best train-subset 83.57% median 76.67%
+evolve gen 100: best train-subset 84.33% median 74.18%
+evolve gen 125: best train-subset 85.13% median 77.72%
+evolve gen 150: best train-subset 85.20% median 76.73%
+evolve gen 175: best train-subset 85.73% median 76.77%
+evolve gen 199: best train-subset 85.87% median 77.67%
+hill round 1: changed 12, train 87.68%
+hill round 2: changed 4, train 88.13%
+hill round 3: changed 0, train 88.13%
+{"dataset": "mnist", "generator": "pow", "transform": "grad2", "features": 57, "bytes": 154, "ceiling_val": 96.19, "val_acc": 87.09, "test_acc": 88.04, "test_shift1px": 82.4, "test_shift3px": 42.47, "seconds": 65.0}
+
+=== mnist pow k=100 ===
+evolve gen 0: best train-subset 58.77% median 17.12%
+evolve gen 25: best train-subset 79.00% median 62.22%
+evolve gen 50: best train-subset 83.13% median 71.80%
+evolve gen 75: best train-subset 85.30% median 74.88%
+evolve gen 100: best train-subset 86.23% median 76.83%
+evolve gen 125: best train-subset 87.63% median 77.37%
+evolve gen 150: best train-subset 87.90% median 78.95%
+evolve gen 175: best train-subset 87.90% median 79.50%
+evolve gen 199: best train-subset 88.33% median 79.23%
+hill round 1: changed 25, train 90.61%
+hill round 2: changed 12, train 91.15%
+hill round 3: changed 5, train 91.26%
+hill round 4: changed 0, train 91.26%
+{"dataset": "mnist", "generator": "pow", "transform": "grad2", "features": 100, "bytes": 198, "ceiling_val": 96.72, "val_acc": 90.13, "test_acc": 90.86, "test_shift1px": 86.29, "test_shift3px": 51.32, "seconds": 117.5}
+
+=== mnist pow k=150 ===
+evolve gen 0: best train-subset 51.10% median 17.18%
+evolve gen 25: best train-subset 74.00% median 60.45%
+evolve gen 50: best train-subset 78.47% median 66.23%
+evolve gen 75: best train-subset 80.93% median 69.93%
+evolve gen 100: best train-subset 82.53% median 71.17%
+evolve gen 125: best train-subset 83.00% median 72.22%
+evolve gen 150: best train-subset 84.13% median 72.58%
+evolve gen 175: best train-subset 84.13% median 73.68%
+evolve gen 198: stagnation injection
+evolve gen 199: best train-subset 84.13% median 62.57%
+hill round 1: changed 66, train 90.71%
+hill round 2: changed 25, train 92.06%
+hill round 3: changed 7, train 92.32%
+hill round 4: changed 6, train 92.42%
+hill round 5: changed 0, train 92.42%
+{"dataset": "mnist", "generator": "pow", "transform": "grad2", "features": 150, "bytes": 248, "ceiling_val": 96.88, "val_acc": 90.98, "test_acc": 91.65, "test_shift1px": 87.39, "test_shift3px": 51.52, "seconds": 195.9}
+
+=== mnist mod89 k=32 ===
+evolve gen 0: best train-subset 50.90% median 16.33%
+evolve gen 25: best train-subset 67.67% median 63.12%
+evolve gen 50: best train-subset 70.03% median 65.52%
+evolve gen 75: best train-subset 71.43% median 63.57%
+evolve gen 100: best train-subset 73.30% median 67.07%
+evolve gen 125: best train-subset 74.93% median 69.48%
+evolve gen 150: best train-subset 75.13% median 70.20%
+evolve gen 175: best train-subset 75.13% median 69.18%
+evolve gen 194: stagnation injection
+evolve gen 199: best train-subset 75.13% median 69.68%
+hill round 1: changed 4, train 74.89%
+hill round 2: changed 3, train 75.51%
+hill round 3: changed 2, train 75.62%
+hill round 4: changed 2, train 75.91%
+hill round 5: changed 2, train 76.12%
+hill round 6: changed 0, train 76.12%
+{"dataset": "mnist", "generator": "mod89", "transform": "grad2", "features": 32, "bytes": 136, "ceiling_val": 94.05, "val_acc": 75.98, "test_acc": 76.01, "test_shift1px": 68.37, "test_shift3px": 35.54, "seconds": 39.8}
+
+=== mnist mod89 k=57 ===
+evolve gen 0: best train-subset 53.53% median 22.03%
+evolve gen 25: best train-subset 82.63% median 71.97%
+evolve gen 50: best train-subset 85.33% median 75.15%
+evolve gen 75: best train-subset 87.13% median 79.68%
+evolve gen 100: best train-subset 87.93% median 77.53%
+evolve gen 125: best train-subset 88.20% median 81.00%
+evolve gen 150: best train-subset 88.47% median 78.80%
+evolve gen 175: best train-subset 88.47% median 80.63%
+evolve gen 199: best train-subset 88.80% median 80.32%
+hill round 1: changed 4, train 88.44%
+hill round 2: changed 0, train 88.44%
+{"dataset": "mnist", "generator": "mod89", "transform": "grad2", "features": 57, "bytes": 161, "ceiling_val": 96.19, "val_acc": 87.21, "test_acc": 87.37, "test_shift1px": 82.89, "test_shift3px": 50.34, "seconds": 49.0}
+
+=== mnist mod89 k=100 ===
+evolve gen 0: best train-subset 57.10% median 20.10%
+evolve gen 25: best train-subset 80.83% median 68.13%
+evolve gen 50: best train-subset 86.37% median 73.75%
+evolve gen 75: best train-subset 87.23% median 79.03%
+evolve gen 100: best train-subset 88.37% median 81.12%
+evolve gen 125: best train-subset 89.17% median 80.37%
+evolve gen 150: best train-subset 89.70% median 82.12%
+evolve gen 175: best train-subset 90.13% median 83.12%
+evolve gen 199: best train-subset 90.13% median 81.08%
+hill round 1: changed 24, train 91.58%
+hill round 2: changed 2, train 91.63%
+hill round 3: changed 1, train 91.66%
+hill round 4: changed 0, train 91.66%
+{"dataset": "mnist", "generator": "mod89", "transform": "grad2", "features": 100, "bytes": 205, "ceiling_val": 96.72, "val_acc": 90.13, "test_acc": 90.11, "test_shift1px": 87.24, "test_shift3px": 56.45, "seconds": 103.7}
+
+=== mnist mod89 k=150 ===
+evolve gen 0: best train-subset 60.13% median 20.78%
+evolve gen 25: best train-subset 78.13% median 68.88%
+evolve gen 50: best train-subset 83.27% median 71.33%
+evolve gen 75: best train-subset 84.67% median 74.28%
+evolve gen 100: best train-subset 85.40% median 76.32%
+evolve gen 125: best train-subset 85.97% median 75.95%
+evolve gen 150: best train-subset 86.80% median 77.65%
+evolve gen 175: best train-subset 86.80% median 79.10%
+evolve gen 199: best train-subset 86.80% median 77.88%
+hill round 1: changed 48, train 91.41%
+hill round 2: changed 2, train 91.48%
+hill round 3: changed 0, train 91.48%
+{"dataset": "mnist", "generator": "mod89", "transform": "grad2", "features": 150, "bytes": 255, "ceiling_val": 96.88, "val_acc": 89.47, "test_acc": 89.94, "test_shift1px": 85.67, "test_shift3px": 54.25, "seconds": 147.9}
+
+=== fashion pow k=57 ===
+evolve gen 0: best train-subset 49.37% median 22.17%
+evolve gen 25: best train-subset 62.50% median 55.28%
+evolve gen 50: best train-subset 65.37% median 59.45%
+evolve gen 75: best train-subset 65.77% median 62.82%
+evolve gen 100: best train-subset 66.23% median 61.43%
+evolve gen 125: best train-subset 66.30% median 62.90%
+evolve gen 150: best train-subset 66.47% median 60.57%
+evolve gen 175: best train-subset 66.63% median 62.77%
+evolve gen 199: best train-subset 66.67% median 62.07%
+hill round 1: changed 19, train 69.16%
+hill round 2: changed 4, train 69.41%
+hill round 3: changed 0, train 69.41%
+{"dataset": "fashion", "generator": "pow", "transform": "grad2", "features": 57, "bytes": 154, "ceiling_val": 80.4, "val_acc": 67.22, "test_acc": 67.25, "test_shift1px": 64.56, "test_shift3px": 52.13, "seconds": 95.6}
+
+=== fashion pow k=100 ===
+evolve gen 0: best train-subset 60.60% median 23.48%
+evolve gen 25: best train-subset 69.67% median 61.53%
+evolve gen 50: best train-subset 72.60% median 65.80%
+evolve gen 75: best train-subset 73.97% median 67.67%
+evolve gen 100: best train-subset 74.67% median 68.48%
+evolve gen 125: best train-subset 75.13% median 68.65%
+evolve gen 150: best train-subset 75.67% median 68.35%
+evolve gen 175: best train-subset 75.87% median 69.68%
+evolve gen 199: best train-subset 75.87% median 68.82%
+hill round 1: changed 26, train 76.44%
+hill round 2: changed 7, train 76.81%
+hill round 3: changed 5, train 76.90%
+hill round 4: changed 4, train 76.99%
+hill round 5: changed 5, train 77.15%
+hill round 6: changed 3, train 77.20%
+{"dataset": "fashion", "generator": "pow", "transform": "grad2", "features": 100, "bytes": 198, "ceiling_val": 83.25, "val_acc": 75.66, "test_acc": 75.4, "test_shift1px": 72.47, "test_shift3px": 60.26, "seconds": 136.2}
+
+=== fashion mod89 k=57 ===
+evolve gen 0: best train-subset 46.10% median 16.80%
+evolve gen 25: best train-subset 65.83% median 60.62%
+evolve gen 50: best train-subset 67.30% median 60.70%
+evolve gen 75: best train-subset 68.00% median 63.12%
+evolve gen 100: best train-subset 68.57% median 62.42%
+evolve gen 125: best train-subset 69.30% median 63.92%
+evolve gen 150: best train-subset 69.30% median 63.22%
+evolve gen 175: best train-subset 69.30% median 64.62%
+evolve gen 175: stagnation injection
+evolve gen 199: best train-subset 69.47% median 62.82%
+hill round 1: changed 22, train 71.01%
+hill round 2: changed 7, train 71.32%
+hill round 3: changed 1, train 71.33%
+hill round 4: changed 6, train 71.79%
+hill round 5: changed 4, train 72.00%
+hill round 6: changed 6, train 72.20%
+{"dataset": "fashion", "generator": "mod89", "transform": "grad2", "features": 57, "bytes": 161, "ceiling_val": 80.4, "val_acc": 71.39, "test_acc": 70.52, "test_shift1px": 65.27, "test_shift3px": 50.48, "seconds": 69.9}
+
+=== fashion mod89 k=100 ===
+evolve gen 0: best train-subset 57.80% median 24.78%
+evolve gen 25: best train-subset 68.37% median 58.97%
+evolve gen 50: best train-subset 70.53% median 63.00%
+evolve gen 75: best train-subset 71.90% median 65.68%
+evolve gen 100: best train-subset 74.07% median 68.17%
+evolve gen 125: best train-subset 74.77% median 68.55%
+evolve gen 150: best train-subset 74.83% median 69.58%
+evolve gen 175: best train-subset 75.70% median 69.75%
+evolve gen 199: best train-subset 76.10% median 71.15%
+hill round 1: changed 28, train 76.78%
+hill round 2: changed 7, train 77.11%
+hill round 3: changed 4, train 77.16%
+hill round 4: changed 0, train 77.16%
+{"dataset": "fashion", "generator": "mod89", "transform": "grad2", "features": 100, "bytes": 205, "ceiling_val": 83.25, "val_acc": 75.84, "test_acc": 75.27, "test_shift1px": 71.26, "test_shift3px": 56.86, "seconds": 101.1}
+
+wrote pareto_results.json

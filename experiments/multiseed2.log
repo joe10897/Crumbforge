@@ -1,0 +1,40 @@
+pool: round1 winner val 91.4
+r2-seed0-magnitude: val 90.27 (58s)
+r2-seed1-direction: val 89.23 (54s)
+r2-seed2-magnitude: val 89.27 (39s)
+r2-seed3-direction: val 88.24 (46s)
+r2-seed4-magnitude: val 85.93 (60s)
+r2-seed5-direction: val 89.96 (56s)
+r2-seed6-magnitude: val 89.43 (48s)
+r2-seed7-direction: val 87.71 (49s)
+r2-seed8-magnitude: val 89.95 (53s)
+r2-seed9-direction: val 87.94 (41s)
+r2-seed10-magnitude: val 82.68 (47s)
+r2-seed11-direction: val 89.6 (56s)
+r2-seed12-magnitude: val 89.45 (48s)
+r2-seed13-direction: val 86.98 (47s)
+r2-seed14-magnitude: val 87.47 (52s)
+r2-seed15-direction: val 86.81 (54s)
+parents: [('round1-winner', 91.4), ('r2-seed0-magnitude', 90.27), ('r2-seed5-direction', 89.96), ('r2-seed8-magnitude', 89.95), ('r2-seed11-direction', 89.6), ('r2-seed12-magnitude', 89.45)]
+cross-hill0: val 86.13 (19s)
+cross-hill1: val 86.37 (24s)
+cross-hill2: val 86.55 (18s)
+cross-hill3: val 88.83 (24s)
+cross-hill4: val 87.09 (23s)
+cross-hill5: val 89.02 (27s)
+cross-evolve: val 91.44 (51s)
+
+val ranking: [('cross-evolve', 91.44), ('round1-winner', 91.4), ('r2-seed0-magnitude', 90.27), ('r2-seed5-direction', 89.96), ('r2-seed8-magnitude', 89.95), ('r2-seed11-direction', 89.6), ('r2-seed12-magnitude', 89.45), ('r2-seed6-magnitude', 89.43)]
+hill round 1: changed 1, train 91.50%
+hill round 2: changed 0, train 91.50%
+polished cross-evolve: val 91.28
+hill round 1: changed 0, train 90.27%
+polished r2-seed0-magnitude: val 90.27
+hill round 1: changed 4, train 90.16%
+hill round 2: changed 0, train 90.16%
+polished r2-seed5-direction: val 90.12
+
+RESULT {"selected": "round1-winner", "bytes": 154, "val_acc": 91.4, "test_acc": 91.77, "test_shift1px": 86.83, "test_shift3px": 48.54, "pool_val": [91.4, 91.28, 90.27, 90.12, 89.95, 89.6, 89.45, 89.43, 89.27, 89.23, 89.02, 88.83, 88.24, 87.94, 87.71, 87.47, 87.09, 86.98, 86.81, 86.55, 86.37, 86.13, 85.93, 82.68]}
+from numpy import*
+d=gradient
+p=argmin([*b"K(AtD&hE>Vy-raj$_ZT|JI`xvGcd,KH+y|#sNfw;ixF}jH-d,W>qQ~mzP"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])

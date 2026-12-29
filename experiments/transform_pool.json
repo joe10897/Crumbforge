@@ -1,0 +1,158 @@
+[
+  {
+    "variant": "grad2_T3",
+    "seed": "current-best",
+    "val_acc": 91.44,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"K(AtD.hE>Vy-raj$_ZT|JI@xvGcU,KH+y|SsNfw;ixF}jH-d,W>qQ~mzP\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])"
+  },
+  {
+    "variant": "grad2_offset20",
+    "seed": "restart0-magnitude",
+    "val_acc": 87.55,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"twkxJ59<?[pq'fKsTk-FyzP_U8)E2EV];~MZP6Twy!@-7|`Q=g~%z%3\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[20:75])"
+  },
+  {
+    "variant": "grad2_offset20",
+    "seed": "restart1-direction",
+    "val_acc": 88.37,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"(O?xt5YE?Dpr'*-s<B-FJZ<,yH=v2zAq;AM^PmS_qK8FMYe.fHQ%fOL\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[20:75])"
+  },
+  {
+    "variant": "grad2_offset20",
+    "seed": "restart2-magnitude",
+    "val_acc": 86.17,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"tI%xt59E?6pq'fRsvPRFyx _MG-]2$Vqv~!ZPfT}@!b-UYP.a4CLz%3\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[20:75])"
+  },
+  {
+    "variant": "grad2_offset20",
+    "seed": "cross0",
+    "val_acc": 88.37,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"(O?xt5YE?Dpr'*-s<B-FJZ<,yH=v2zAq;AM^PmS_qK8FMYe.fHQ%fOL\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[20:75])"
+  },
+  {
+    "variant": "grad2_offset20",
+    "seed": "cross1",
+    "val_acc": 88.37,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"(O?xt5YE?Dpr'*-s<B-FJZ<,yH=v2zAq;AM^PmS_qK8FMYe.fHQ%fOL\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[20:75])"
+  },
+  {
+    "variant": "grad2_T6",
+    "seed": "restart0-magnitude",
+    "val_acc": 83.16,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"@@ 0pB,E*YMT a`j,ZW),XW%WA@o)/@@@,Q,@EzO?kJGR3bP@RU|Rs`d \"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:6].flat[:57])"
+  },
+  {
+    "variant": "grad2_T6",
+    "seed": "restart1-direction",
+    "val_acc": 75.27,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"X][<?.hI]YyWr(iF_0,xvQW3[} YSF SzkMlt;tO@tJGR3bT4qei#G%R[\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:6].flat[:57])"
+  },
+  {
+    "variant": "grad2_T6",
+    "seed": "restart2-magnitude",
+    "val_acc": 82.52,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"@ `#&F,E*QMS@a@$_ZbAdBua@-@zRR`P -v2_FkI@kv8E3bP`RyQRs1l`\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:6].flat[:57])"
+  },
+  {
+    "variant": "grad2_T6",
+    "seed": "cross0",
+    "val_acc": 82.99,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"@``#&F,E*Qz- a@$_ZbAdBua -@zRR`P`-v2_FkI@kv8E3bP`RyQRs1l@\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:6].flat[:57])"
+  },
+  {
+    "variant": "grad2_T6",
+    "seed": "cross1",
+    "val_acc": 83.16,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"@@ 0pB,E*YMT a`j,ZW),XW%WA@o)/@@@,Q,@EzO?kJGR3bP@RU|Rs`d \"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:6].flat[:57])"
+  },
+  {
+    "variant": "grad2_T4",
+    "seed": "restart0-magnitude",
+    "val_acc": 88.71,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"@vzJr}HH*qPTrnzP_Jb, =b3_MJIvJm7RdHOpRp6#s`3vF!RxfwFqs`m,\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:4].flat[:57])"
+  },
+  {
+    "variant": "grad2_T4",
+    "seed": "restart1-direction",
+    "val_acc": 85.02,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"@wlzd{xETY bra<F_mbFq6W%_LJIu4vGqsfKHq'|#sq0NxH'<GwF_^%}|\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:4].flat[:57])"
+  },
+  {
+    "variant": "grad2_T4",
+    "seed": "restart2-magnitude",
+    "val_acc": 84.91,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"@yfJ;Rh5*Y<Tra4F_Jb~0,)3_ >IFkSGR!fOHry1#sX30-hR^fwF9b)m/\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:4].flat[:57])"
+  },
+  {
+    "variant": "grad2_T4",
+    "seed": "cross0",
+    "val_acc": 88.25,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"@vzJr}HH*qJTrnzT_Jb, vb3_MJIvJm7RdHOpRpf#sF3v-!RxfwFqs`m,\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:4].flat[:57])"
+  },
+  {
+    "variant": "grad2_T4",
+    "seed": "cross1",
+    "val_acc": 88.84,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"@vzJr}HH*qPTrnzT_Jb,`=b3_MJIvJm70dHOpRp6#s`3vF!RxfwFqs`m,\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:4].flat[:57])"
+  },
+  {
+    "variant": "grad2_T2",
+    "seed": "restart0-magnitude",
+    "val_acc": 79.43,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"@8vt~:H.*VwD}&JIV[[G1dQT%GUe0t%,zGg1 )vf)&qRXwBfzE@g% @u[\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:2].flat[:57])"
+  },
+  {
+    "variant": "grad2_T2",
+    "seed": "restart1-direction",
+    "val_acc": 78.13,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"m]vT}&h98VUFy&JS8x=G%d[TbGw1Zt%,QH{1MZof-&iOGS;fb$%cJ[:1D\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:2].flat[:57])"
+  },
+  {
+    "variant": "grad2_T2",
+    "seed": "restart2-magnitude",
+    "val_acc": 83.23,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"vvv07&Hc*VMC}&nOkxSGiMfTfkUFZt Vzo};X) fbb@RG-1fz$`?/0@uF\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:2].flat[:57])"
+  },
+  {
+    "variant": "grad2_T2",
+    "seed": "cross0",
+    "val_acc": 83.48,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"vvv0eQH.*VMD}&nIkxSGiUfTfkUF0t VzoR1X)`fbb@RG-1fz$`?/0@uF\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:2].flat[:57])"
+  },
+  {
+    "variant": "grad2_T2",
+    "seed": "cross1",
+    "val_acc": 83.41,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"vvv0s&Hc*VJC}&nOkxSGiMfTfkUFZ2 VzH};X) fbb@RG-1fz$`?`0`uF\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:2].flat[:57])"
+  },
+  {
+    "variant": "rfftmag_T3",
+    "seed": "restart0-magnitude",
+    "val_acc": 57.06,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"VZk(B&u(BH/voN1yH7=`x.3'*<IdOO`vO{1_`EXZit@z5$&xFM.9:\"]**c_[11:21]@abs(fft.rfftn(X*d(d(X)))).T[:,:3].flat[:53])"
+  },
+  {
+    "variant": "rfftmag_T3",
+    "seed": "restart1-direction",
+    "val_acc": 61.85,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"}[ly7rtwMwaW]4s}A6=$|kfIs}(c!eP-oa.N)li#LtiOS3/rxR;]q\"]**c_[11:21]@abs(fft.rfftn(X*d(d(X)))).T[:,:3].flat[:53])"
+  },
+  {
+    "variant": "rfftmag_T3",
+    "seed": "restart2-magnitude",
+    "val_acc": 48.2,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"``o=e@;7ywE?FAYU2Ng@3f'+`b7j }y)Sh9N@3#M8(ZU)@9z@#X?]\"]**c_[11:21]@abs(fft.rfftn(X*d(d(X)))).T[:,:3].flat[:53])"
+  },
+  {
+    "variant": "rfftmag_T3",
+    "seed": "cross0",
+    "val_acc": 65.17,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"}[l*7rtwMOaW]4s>l6=$|kfIs}fc!eu'oAoN)/ilLtiOSlLrxR;%r\"]**c_[11:21]@abs(fft.rfftn(X*d(d(X)))).T[:,:3].flat[:53])"
+  },
+  {
+    "variant": "rfftmag_T3",
+    "seed": "cross1",
+    "val_acc": 68.21,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"}[l]7rth;!aW]$s>u6=$|kfIs}(?!eP-oa.N)li)LtipS31VxdBY&\"]**c_[11:21]@abs(fft.rfftn(X*d(d(X)))).T[:,:3].flat[:53])"
+  }
+]

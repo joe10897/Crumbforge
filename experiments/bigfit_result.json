@@ -1,0 +1,9 @@
+{
+  "selected": "bigfit-cross2",
+  "bytes": 154,
+  "val_acc_new_slice": 91.65,
+  "test_acc": 91.93,
+  "program": "from numpy import*\nd=gradient\np=argmin([*b\"K(AtD+hE>?y-raj$_ZT|JI@xvGcU,KH+yq0sNfw;ixF}jh-d,W>qQ~mzP\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])",
+  "test_shift1px": 88.49,
+  "test_shift3px": 51.74
+}

@@ -1,0 +1,24 @@
+note: round2 cross-evolve pre-polish val 91.44 was overwritten; regenerating via new runs
+parents: [('round1-winner', 91.4), ('cross-evolve', 91.28), ('r2-seed0-magnitude', 90.27), ('r2-seed5-direction', 90.12), ('r2-seed8-magnitude', 89.95), ('r2-seed11-direction', 89.6)]
+cross-evolve-r0: val 91.21 (52s)
+cross-evolve-r1: val 91.44 (48s)
+cross-evolve-r2: val 91.36 (52s)
+cross-evolve-r3: val 91.39 (47s)
+cross-evolve-r4: val 91.44 (47s)
+cross-evolve-r5: val 91.44 (44s)
+
+val ranking: [('cross-evolve-r1', 91.44), ('cross-evolve-r4', 91.44), ('cross-evolve-r5', 91.44), ('round1-winner', 91.4), ('cross-evolve-r3', 91.39), ('cross-evolve-r2', 91.36), ('cross-evolve', 91.28), ('cross-evolve-r0', 91.21)]
+hill round 1: changed 1, train 91.50%
+hill round 2: changed 0, train 91.50%
+polished cross-evolve-r1: val 91.44 -> 91.28 (both kept)
+hill round 1: changed 1, train 91.50%
+hill round 2: changed 0, train 91.50%
+polished cross-evolve-r4: val 91.44 -> 91.28 (both kept)
+hill round 1: changed 1, train 91.50%
+hill round 2: changed 0, train 91.50%
+polished cross-evolve-r5: val 91.44 -> 91.28 (both kept)
+
+RESULT {"selected": "cross-evolve-r1", "bytes": 154, "val_acc": 91.44, "test_acc": 91.99, "test_shift1px": 87.6, "test_shift3px": 49.71, "pool_val": [91.44, 91.44, 91.44, 91.4, 91.39, 91.36, 91.28, 91.28, 91.28, 91.28, 91.21, 90.27, 90.12, 89.95, 89.6, 89.45, 89.43, 89.27, 89.23, 89.02, 88.83, 88.24, 87.94, 87.71, 87.47, 87.09, 86.98, 86.81, 86.55, 86.37, 86.13, 85.93, 82.68]}
+from numpy import*
+d=gradient
+p=argmin([*b"K(AtD.hE>Vy-raj$_ZT|JI@xvGcU,KH+y|SsNfw;ixF}jH-d,W>qQ~mzP"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])

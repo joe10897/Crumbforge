@@ -1,0 +1,170 @@
+[
+  {
+    "name": "grad2_T3",
+    "expr": "fft.irfftn(X*d(d(X))).T[:,:3].flat[:57]",
+    "k": 57,
+    "overhead": 97,
+    "ceiling_val": 96.19,
+    "snap_val": {
+      "magnitude": 12.8,
+      "direction": 14.78
+    },
+    "feat_std_median": 80.067
+  },
+  {
+    "name": "grad2_offset20",
+    "expr": "fft.irfftn(X*d(d(X))).T[:,:3].flat[20:75]",
+    "k": 55,
+    "overhead": 99,
+    "ceiling_val": 95.73,
+    "snap_val": {
+      "magnitude": 32.29,
+      "direction": 41.47
+    },
+    "feat_std_median": 84.125
+  },
+  {
+    "name": "grad2_T4",
+    "expr": "fft.irfftn(X*d(d(X))).T[:,:4].flat[:57]",
+    "k": 57,
+    "overhead": 97,
+    "ceiling_val": 95.53,
+    "snap_val": {
+      "magnitude": 17.94,
+      "direction": 14.18
+    },
+    "feat_std_median": 80.067
+  },
+  {
+    "name": "grad2_T6",
+    "expr": "fft.irfftn(X*d(d(X))).T[:,:6].flat[:57]",
+    "k": 57,
+    "overhead": 97,
+    "ceiling_val": 95.02,
+    "snap_val": {
+      "magnitude": 46.97,
+      "direction": 27.62
+    },
+    "feat_std_median": 80.067
+  },
+  {
+    "name": "grad2_T2",
+    "expr": "fft.irfftn(X*d(d(X))).T[:,:2].flat[:57]",
+    "k": 57,
+    "overhead": 97,
+    "ceiling_val": 94.59,
+    "snap_val": {
+      "magnitude": 12.01,
+      "direction": 24.86
+    },
+    "feat_std_median": 81.453
+  },
+  {
+    "name": "grad2_T3_sq",
+    "expr": "fft.irfftn(X*d(d(X))).T[:,:3].flat[:54]**2",
+    "k": 54,
+    "overhead": 100,
+    "ceiling_val": 94.01,
+    "snap_val": {
+      "magnitude": 10.19,
+      "direction": 9.55
+    },
+    "feat_std_median": 15042.564
+  },
+  {
+    "name": "rfftmag_T3",
+    "expr": "abs(fft.rfftn(X*d(d(X)))).T[:,:3].flat[:53]",
+    "k": 53,
+    "overhead": 101,
+    "ceiling_val": 93.66,
+    "snap_val": {
+      "magnitude": 9.67,
+      "direction": 9.56
+    },
+    "feat_std_median": 323580.882
+  },
+  {
+    "name": "pool7",
+    "expr": "X.reshape(7,4,7,4).mean((1,3)).flat[:56]",
+    "k": 56,
+    "overhead": 98,
+    "ceiling_val": 88.21,
+    "snap_val": {
+      "magnitude": 8.73,
+      "direction": 37.99
+    },
+    "feat_std_median": 29.216
+  },
+  {
+    "name": "irfft_X_T3",
+    "expr": "fft.irfftn(X).T[:,:3].flat[:65]",
+    "k": 65,
+    "overhead": 89,
+    "ceiling_val": 82.71,
+    "snap_val": {
+      "magnitude": 41.31,
+      "direction": 30.75
+    },
+    "feat_std_median": 2.672
+  },
+  {
+    "name": "grad2_noX",
+    "expr": "fft.irfftn(d(d(X))).T[:,:3].flat[:59]",
+    "k": 59,
+    "overhead": 95,
+    "ceiling_val": 79.68,
+    "snap_val": {
+      "magnitude": 28.02,
+      "direction": 18.18
+    },
+    "feat_std_median": 0.145
+  },
+  {
+    "name": "rfftmag_noT",
+    "expr": "abs(fft.rfftn(X)).flat[:69]",
+    "k": 69,
+    "overhead": 85,
+    "ceiling_val": 78.55,
+    "snap_val": {
+      "magnitude": 9.67,
+      "direction": 15.31
+    },
+    "feat_std_median": 1146.475
+  },
+  {
+    "name": "x2grad2_T3",
+    "expr": "fft.irfftn(X*X*d(d(X))).T[:,:3].flat[:55]",
+    "k": 55,
+    "overhead": 99,
+    "ceiling_val": 75.89,
+    "snap_val": {
+      "magnitude": 27.38,
+      "direction": 30.62
+    },
+    "feat_std_median": 36.027
+  },
+  {
+    "name": "grad2_noT",
+    "expr": "fft.irfftn(X*d(d(X))).flat[:65]",
+    "k": 65,
+    "overhead": 89,
+    "ceiling_val": 69.57,
+    "snap_val": {
+      "magnitude": 20.78,
+      "direction": 22.71
+    },
+    "feat_std_median": 108.833
+  },
+  {
+    "name": "grad2_rows3",
+    "expr": "fft.irfftn(X*d(d(X)))[:3].flat[:61]",
+    "k": 61,
+    "overhead": 93,
+    "ceiling_val": 68.69,
+    "snap_val": {
+      "magnitude": 24.18,
+      "direction": 22.33
+    },
+    "feat_std_median": 106.785
+  }
+]

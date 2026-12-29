@@ -1,0 +1,24 @@
+{
+  "selected_seed": 10,
+  "bytes": 154,
+  "val_acc": 91.4,
+  "test_acc": 91.77,
+  "test_shift1px": 86.83,
+  "test_shift3px": 48.54,
+  "pool_val": [
+    91.4,
+    90.62,
+    89.86,
+    89.45,
+    89.4,
+    88.12,
+    87.87,
+    84.35,
+    79.84,
+    74.1,
+    74.07,
+    73.83,
+    66.95
+  ],
+  "program": "from numpy import*\nd=gradient\np=argmin([*b\"K(AtD&hE>Vy-raj$_ZT|JI`xvGcd,KH+y|#sNfw;ixF}jH-d,W>qQ~mzP\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])"
+}

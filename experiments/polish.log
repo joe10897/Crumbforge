@@ -1,0 +1,87 @@
+
+=== polish mnist pow k=32 ===
+hill round 1: changed 3, train 76.53%
+hill round 2: changed 1, train 76.59%
+hill round 3: changed 1, train 76.61%
+hill round 4: changed 0, train 76.61%
+{"dataset": "mnist", "generator": "pow", "transform": "grad2", "features": 32, "bytes": 129, "ceiling_val": 94.05, "val_acc": 76.99, "test_acc": 77.41, "test_shift1px": 70.05, "test_shift3px": 37.74, "seconds": 66.2, "polish_seconds": 24.7}
+
+=== polish mnist pow k=57 ===
+hill round 1: changed 2, train 87.22%
+hill round 2: changed 0, train 87.22%
+{"dataset": "mnist", "generator": "pow", "transform": "grad2", "features": 57, "bytes": 154, "ceiling_val": 96.19, "val_acc": 87.42, "test_acc": 87.98, "test_shift1px": 82.64, "test_shift3px": 43.9, "seconds": 65.0, "polish_seconds": 21.0}
+
+=== polish mnist pow k=100 ===
+hill round 1: changed 16, train 91.44%
+hill round 2: changed 4, train 91.50%
+hill round 3: changed 5, train 91.64%
+hill round 4: changed 12, train 92.38%
+hill round 5: changed 4, train 92.69%
+hill round 6: changed 0, train 92.69%
+{"dataset": "mnist", "generator": "pow", "transform": "grad2", "features": 100, "bytes": 198, "ceiling_val": 96.72, "val_acc": 91.91, "test_acc": 92.66, "test_shift1px": 87.52, "test_shift3px": 50.49, "seconds": 117.5, "polish_seconds": 104.3}
+
+=== polish mnist pow k=150 ===
+hill round 1: changed 12, train 91.47%
+hill round 2: changed 12, train 91.64%
+hill round 3: changed 3, train 91.67%
+hill round 4: changed 0, train 91.67%
+{"dataset": "mnist", "generator": "pow", "transform": "grad2", "features": 150, "bytes": 248, "ceiling_val": 96.88, "val_acc": 90.8, "test_acc": 91.82, "test_shift1px": 87.83, "test_shift3px": 52.83, "seconds": 195.9, "polish_seconds": 109.9}
+
+=== polish mnist mod89 k=32 ===
+hill round 1: changed 0, train 75.03%
+{"dataset": "mnist", "generator": "mod89", "transform": "grad2", "features": 32, "bytes": 136, "ceiling_val": 94.05, "val_acc": 75.98, "test_acc": 76.01, "test_shift1px": 68.37, "test_shift3px": 35.54, "seconds": 39.8, "polish_seconds": 6.2}
+
+=== polish mnist mod89 k=57 ===
+hill round 1: changed 6, train 88.48%
+hill round 2: changed 2, train 88.50%
+hill round 3: changed 2, train 88.63%
+hill round 4: changed 5, train 88.87%
+hill round 5: changed 2, train 88.92%
+hill round 6: changed 1, train 88.94%
+{"dataset": "mnist", "generator": "mod89", "transform": "grad2", "features": 57, "bytes": 161, "ceiling_val": 96.19, "val_acc": 88.4, "test_acc": 88.37, "test_shift1px": 84.31, "test_shift3px": 51.89, "seconds": 49.0, "polish_seconds": 61.6}
+
+=== polish mnist mod89 k=100 ===
+hill round 1: changed 18, train 91.70%
+hill round 2: changed 15, train 92.32%
+hill round 3: changed 12, train 92.77%
+hill round 4: changed 8, train 93.13%
+hill round 5: changed 0, train 93.13%
+{"dataset": "mnist", "generator": "mod89", "transform": "grad2", "features": 100, "bytes": 205, "ceiling_val": 96.72, "val_acc": 92.83, "test_acc": 92.88, "test_shift1px": 89.64, "test_shift3px": 60.57, "seconds": 103.7, "polish_seconds": 89.1}
+
+=== polish mnist mod89 k=150 ===
+hill round 1: changed 19, train 90.92%
+hill round 2: changed 18, train 91.49%
+hill round 3: changed 13, train 91.89%
+hill round 4: changed 0, train 91.89%
+{"dataset": "mnist", "generator": "mod89", "transform": "grad2", "features": 150, "bytes": 255, "ceiling_val": 96.88, "val_acc": 90.66, "test_acc": 90.9, "test_shift1px": 87.54, "test_shift3px": 53.54, "seconds": 147.9, "polish_seconds": 111.3}
+
+=== polish fashion pow k=57 ===
+hill round 1: changed 4, train 68.53%
+hill round 2: changed 5, train 68.59%
+hill round 3: changed 2, train 68.70%
+hill round 4: changed 3, train 68.78%
+hill round 5: changed 1, train 68.79%
+hill round 6: changed 1, train 68.80%
+{"dataset": "fashion", "generator": "pow", "transform": "grad2", "features": 57, "bytes": 154, "ceiling_val": 80.4, "val_acc": 67.49, "test_acc": 67.25, "test_shift1px": 64.64, "test_shift3px": 49.75, "seconds": 95.6, "polish_seconds": 63.1}
+
+=== polish fashion pow k=100 ===
+hill round 1: changed 15, train 76.83%
+hill round 2: changed 9, train 77.11%
+hill round 3: changed 1, train 77.12%
+hill round 4: changed 0, train 77.12%
+{"dataset": "fashion", "generator": "pow", "transform": "grad2", "features": 100, "bytes": 198, "ceiling_val": 83.25, "val_acc": 76.25, "test_acc": 76.35, "test_shift1px": 73.53, "test_shift3px": 59.9, "seconds": 136.2, "polish_seconds": 73.9}
+
+=== polish fashion mod89 k=57 ===
+hill round 1: changed 5, train 71.50%
+hill round 2: changed 6, train 71.81%
+hill round 3: changed 6, train 72.09%
+hill round 4: changed 4, train 72.30%
+hill round 5: changed 0, train 72.30%
+{"dataset": "fashion", "generator": "mod89", "transform": "grad2", "features": 57, "bytes": 161, "ceiling_val": 80.4, "val_acc": 71.76, "test_acc": 70.66, "test_shift1px": 66.74, "test_shift3px": 51.34, "seconds": 69.9, "polish_seconds": 54.8}
+
+=== polish fashion mod89 k=100 ===
+hill round 1: changed 14, train 76.98%
+hill round 2: changed 0, train 76.98%
+{"dataset": "fashion", "generator": "mod89", "transform": "grad2", "features": 100, "bytes": 205, "ceiling_val": 83.25, "val_acc": 76.37, "test_acc": 75.64, "test_shift1px": 71.82, "test_shift3px": 57.6, "seconds": 101.1, "polish_seconds": 38.2}
+
+wrote pareto_polished.json

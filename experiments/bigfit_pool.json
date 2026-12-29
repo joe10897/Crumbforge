@@ -1,0 +1,57 @@
+[
+  {
+    "seed": "current-best",
+    "val_acc": 91.52,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"K(AtD.hE>Vy-raj$_ZT|JI@xvGcU,KH+y|SsNfw;ixF}jH-d,W>qQ~mzP\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])"
+  },
+  {
+    "seed": "bigfit-restart0-magnitude",
+    "val_acc": 89.28,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"@vzWc?h$*VwWraj7[ZZ;JO*XvGq$fKpry|#.%rwF<j`}@G}R,Wa};~uyP\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])"
+  },
+  {
+    "seed": "bigfit-restart1-direction",
+    "val_acc": 89.84,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"hwuZEch$*YyWrazF_ZZQ<!QqTG%yxKpqyQ#DF+wF_xF}7H-1_W)R!~pzT\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])"
+  },
+  {
+    "seed": "bigfit-restart2-magnitude",
+    "val_acc": 88.79,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"@Bvh&.hE*4wWraP/_JZ&JOvr+GcMCKpryfRsLfwM^H JbzWR,waqN~;zT\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])"
+  },
+  {
+    "seed": "bigfit-restart3-direction",
+    "val_acc": 89.58,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"wwwJc]hs*sj-raz/_J},xOQ,vGqdg0HZy|Ts,bvF^^`}3f$rQ2aR;~uz}\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])"
+  },
+  {
+    "seed": "bigfit-restart4-magnitude",
+    "val_acc": 89.09,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"@f%^8Eh$?9jWra /_ZQ&JwvK!GcEfK2qyqWsbfv}xx`=`Z-=,Waq!~bzP\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])"
+  },
+  {
+    "seed": "bigfit-restart5-direction",
+    "val_acc": 88.2,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"'ww4s?'E?YyWra$/_ZZLJI'xvGq3xTHqyq-sLqwFZ4+}78}RDlFR!~uz;\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])"
+  },
+  {
+    "seed": "bigfit-cross0",
+    "val_acc": 91.53,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"K(AtDghE>Vy-raj$_ZT|JI@xvGcU,KH+y|SsNfw;ifF}jH-d,W>qQ~mzP\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])"
+  },
+  {
+    "seed": "bigfit-cross1",
+    "val_acc": 91.41,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"K(AtDshE>Vy-raj$_ZT|JI@xvGcy,K2+y<SsNfw;xfF}jH-d,W>qD~mzP\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])"
+  },
+  {
+    "seed": "bigfit-cross2",
+    "val_acc": 91.65,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"K(AtD+hE>?y-raj$_ZT|JI@xvGcU,KH+yq0sNfw;ixF}jh-d,W>qQ~mzP\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])"
+  },
+  {
+    "seed": "bigfit-cross3",
+    "val_acc": 91.21,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"K(AtD.hE>Vy-raj$_ZT|JI@xvGcU,KH+y|RsNfw;ixF}jH-d,W>qQ~mzP\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])"
+  }
+]

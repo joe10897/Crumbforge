@@ -1,0 +1,32 @@
+grad2_offset20 restart0-magnitude: val 87.55 (36s)
+grad2_offset20 restart1-direction: val 88.37 (49s)
+grad2_offset20 restart2-magnitude: val 86.17 (42s)
+grad2_offset20 cross0: val 88.37 (50s)
+grad2_offset20 cross1: val 88.37 (54s)
+grad2_T6 restart0-magnitude: val 83.16 (47s)
+grad2_T6 restart1-direction: val 75.27 (45s)
+grad2_T6 restart2-magnitude: val 82.52 (45s)
+grad2_T6 cross0: val 82.99 (55s)
+grad2_T6 cross1: val 83.16 (47s)
+grad2_T4 restart0-magnitude: val 88.71 (50s)
+grad2_T4 restart1-direction: val 85.02 (46s)
+grad2_T4 restart2-magnitude: val 84.91 (42s)
+grad2_T4 cross0: val 88.25 (65s)
+grad2_T4 cross1: val 88.84 (47s)
+grad2_T2 restart0-magnitude: val 79.43 (42s)
+grad2_T2 restart1-direction: val 78.13 (33s)
+grad2_T2 restart2-magnitude: val 83.23 (47s)
+grad2_T2 cross0: val 83.48 (48s)
+grad2_T2 cross1: val 83.41 (52s)
+rfftmag_T3 restart0-magnitude: val 57.06 (47s)
+rfftmag_T3 restart1-direction: val 61.85 (34s)
+rfftmag_T3 restart2-magnitude: val 48.2 (47s)
+rfftmag_T3 cross0: val 65.17 (52s)
+rfftmag_T3 cross1: val 68.21 (57s)
+
+val ranking: [('grad2_T3', 'current-best', 91.44), ('grad2_T4', 'cross1', 88.84), ('grad2_T4', 'restart0-magnitude', 88.71), ('grad2_offset20', 'restart1-direction', 88.37), ('grad2_offset20', 'cross0', 88.37), ('grad2_offset20', 'cross1', 88.37), ('grad2_T4', 'cross0', 88.25), ('grad2_offset20', 'restart0-magnitude', 87.55)]
+
+RESULT {"variant": "grad2_T3", "seed": "current-best", "val_acc": 91.44, "bytes": 154, "test_acc": 91.99, "test_shift1px": 87.6, "test_shift3px": 49.71}
+from numpy import*
+d=gradient
+p=argmin([*b"K(AtD.hE>Vy-raj$_ZT|JI@xvGcU,KH+y|SsNfw;ixF}jH-d,W>qQ~mzP"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])

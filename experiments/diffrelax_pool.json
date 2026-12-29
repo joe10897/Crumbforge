@@ -1,0 +1,44 @@
+[
+  {
+    "init": "best",
+    "seed": 0,
+    "val_hard": 84.23,
+    "val_acc": 90.93,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"` @t&?h$2VM-@a.$bv@X@2@@vP 7b&2r/LWs fO;iF`-@Gvq2W R;e@ P\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])"
+  },
+  {
+    "init": "best",
+    "seed": 1,
+    "val_hard": 83.76,
+    "val_acc": 90.29,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\" @@t2Fh!-VMS|aEo|Z @,I`@vPq<,+2{-|T.`fw;Jp b@z-R2W/RMe`@`\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])"
+  },
+  {
+    "init": "snap",
+    "seed": 0,
+    "val_hard": 82.07,
+    "val_acc": 85.75,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"@ @a]R@d_|JS@z d*0  JI @0@ .@ 2r`|@s @`M0d`@@GKR@ $R;e@@P\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])"
+  },
+  {
+    "init": "snap",
+    "seed": 1,
+    "val_hard": 81.12,
+    "val_acc": 84.48,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"@  aF] d@V5W aj$,z`  O @P`vE@`,q@1@s @`@_b`^M8=1^@$}Qe@@P\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])"
+  },
+  {
+    "init": "random",
+    "seed": 0,
+    "val_hard": 80.4,
+    "val_acc": 88.51,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"@` Jg{h2-:JS]ajP*Z`M`I`PSxq33`2qzuWH fwFgz`Sz8TR@l%]!'@ @\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])"
+  },
+  {
+    "init": "random",
+    "seed": 1,
+    "val_hard": 84.67,
+    "val_acc": 89.82,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"   <%EhE*|0}+aM$,z@`@I@ 0@g@b`2g7,Wp zw+0@`@zGW],laR!k@@`\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])"
+  }
+]

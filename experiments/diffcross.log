@@ -1,0 +1,6 @@
+parent vals [91.44, 91.44, 91.44, 91.4, 90.93, 90.29, 89.82, 88.51]
+diffcross run0: val 91.0 (54s)
+diffcross run1: val 91.34 (52s)
+diffcross run2: val 91.44 (48s)
+diffcross run3: val 91.32 (47s)
+BEST 91.44

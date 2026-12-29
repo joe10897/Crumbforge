@@ -1,0 +1,7 @@
+start val 91.44
+pair seed0: fit10k 91.85 val 91.44 (170s)
+pair seed1: fit10k 91.85 val 91.44 (125s)
+pair seed2: fit10k 91.85 val 91.44 (122s)
+island run0: val 91.23 (108s)
+island run1: val 91.37 (117s)
+BEST pair 91.44

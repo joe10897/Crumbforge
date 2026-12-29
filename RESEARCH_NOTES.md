@@ -161,3 +161,36 @@ missing lever at this scale either. Remaining gap to 95.11 is search
 algorithm quality. The 154B research arc is at a natural stopping
 point: 89.00 -> 91.99 via restarts + crossover, with transform and
 data-size hypotheses tested and rejected.
+
+## 2026-12-30 — margin-shaped fitness (negative)
+
+evolve() gained margin_lambda: fitness = acc + lambda * mean tanh(
+normalized margin). Crossover-seeded runs, lambda in {0, .02, .05, .1}
+x2 seeds: val 91.35/91.36 (control), 91.44/91.36, 91.35/91.36,
+91.44/91.32. Best ties the existing 91.44 basin (same key). Margin
+shaping does not escape this basin either. Next candidates: pair
+mutations in hill-climb, island model with migration, differentiable
+relaxation of the pow generator.
+
+## 2026-12-30 — pair mutations + island model (negative)
+
+Pair-mutation annealing from the best key (20k steps x3 seeds, fit10k
+91.85) returned to val 91.44 every time. Island model (4 islands,
+migration crossover) reached val 91.23/91.37. The 91.44 basin is
+attracting every local method we have. Remaining untested lever:
+differentiable relaxation of the pow generator (continuous bytes +
+straight-through rounding), and symbolic program search proper.
+
+## 2026-12-30 — differentiable relaxation
+
+Soft assignment over chars (logits per position, softmax temperature
+annealed 1.0->0.05, CE loss on -scores, Adam). Hard keys straight
+from gradient: val 80.4-84.7 (vs snap 12.8); after hill-climb:
+best-init 90.93/90.29, snap-init 85.75/84.48, random-init
+88.51/89.82. Still below the 91.44 basin, but gradient search finds
+decent keys from random init — a genuinely different basin family.
+Crossover with evolution parents tested next.
+Crossover of differentiable-relaxation keys with evolution parents:
+val 91.00/91.34/91.44/91.32 — ties the basin, does not break it.
+Six levers tested, basin holds. Next: generalization (EMNIST/KMNIST)
+and paper framing around the basin/negative-results story.

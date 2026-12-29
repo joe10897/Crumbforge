@@ -126,7 +126,8 @@ def anneal(gen, key, F, y, n_classes=10, steps=4000, seed=0, log=None):
 
 
 def evolve(gen, F, y, n_classes=10, pop_size=128, generations=60,
-           seed_key=None, mutation=0.03, seed=0, log=None, seed_pop=None):
+           seed_key=None, mutation=0.03, seed=0, log=None, seed_pop=None,
+           margin_lambda=0.0):
     """Memetic population search over key bytes.
 
     Fitness is train accuracy on the supplied subset, computed in float32
@@ -165,7 +166,18 @@ def evolve(gen, F, y, n_classes=10, pop_size=128, generations=60,
     def fitness(pop):
         W = code[pos[pop]].transpose(0, 2, 1)    # (P,C,K) float32
         S = np.matmul(W.reshape(-1, k), F32.T).reshape(len(pop), n_classes, -1)
-        return (np.argmin(S, axis=1) == y[None, :]).mean(axis=1)
+        acc = (np.argmin(S, axis=1) == y[None, :]).mean(axis=1)
+        if margin_lambda <= 0:
+            return acc
+        # Margin shaping: accuracy plateaus give evolution no gradient.
+        # Add mean tanh(normalized margin) so near-misses rank below
+        # confident correct keys even at equal accuracy.
+        P, C, N = S.shape
+        true = np.take_along_axis(S, y[None, None, :].repeat(P, 0), axis=1)[:, 0]
+        Sm = S.copy()
+        np.put_along_axis(Sm, y[None, None, :].repeat(P, 0), np.inf, axis=1)
+        margin = (Sm.min(axis=1) - true) / (S.std(axis=1) + 1e-9)
+        return acc + margin_lambda * np.tanh(margin).mean(axis=1)
 
     fit = fitness(pop)
     best_ever, stagnant = -1.0, 0

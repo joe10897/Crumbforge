@@ -1,0 +1,10 @@
+parents val [91.44, 91.44, 91.44, 91.4, 91.39, 91.36]
+lambda=0.0 run0: val 91.35 (47s)
+lambda=0.0 run1: val 91.36 (51s)
+lambda=0.02 run0: val 91.44 (57s)
+lambda=0.02 run1: val 91.36 (56s)
+lambda=0.05 run0: val 91.35 (52s)
+lambda=0.05 run1: val 91.36 (56s)
+lambda=0.1 run0: val 91.44 (52s)
+lambda=0.1 run1: val 91.32 (55s)
+best {'lambda': 0.02, 'run': 0, 'val_acc': 91.44, 'program': 'from numpy import*\nd=gradient\np=argmin([*b"K(AtD.hE>Vy-raj$_ZT|JI@xvGcU,KH+y|SsNfw;ixF}jH-d,W>qQ~mzP"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:57])'}

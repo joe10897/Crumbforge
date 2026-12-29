@@ -69,7 +69,10 @@ generator geometry decides whether search can work at all.
 Full log, including negative results: `RESEARCH_NOTES.md`.
 
 A 200-generation Pareto sweep (32-150 features, MNIST + Fashion-MNIST,
-pow + mod89) is in `experiments/pareto.png`: the MNIST frontier flattens
+pow + mod89):
+
+![Bytes vs accuracy Pareto frontier](experiments/pareto.png)
+ the MNIST frontier flattens
 near 200 bytes and turns down at ~250 bytes (search gets harder faster
 than capacity helps), Fashion's frontier is steep, and mod89 is
 noticeably more shift-robust than pow at similar size. Scaling

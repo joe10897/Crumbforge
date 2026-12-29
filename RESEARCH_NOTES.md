@@ -194,3 +194,12 @@ Crossover of differentiable-relaxation keys with evolution parents:
 val 91.00/91.34/91.44/91.32 — ties the basin, does not break it.
 Six levers tested, basin holds. Next: generalization (EMNIST/KMNIST)
 and paper framing around the basin/negative-results story.
+
+## 2026-12-30 — KMNIST generalization + distribution-shift caveat
+
+Full pipeline on KMNIST 154B: ceiling val 82.05, searched val 70.89,
+test 52.57. Not a bug: ceiling test is 66.37 and raw-pixel linear
+drops val 80.87 -> test 68.73. KMNIST train/test shift is real;
+within-train val selection overestimates by ~18 points here, vs ~1
+point on MNIST/Fashion. datasets.py gained kmnist loader (https +
+UA header; codh 403s plain urllib).

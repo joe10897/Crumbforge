@@ -54,6 +54,19 @@ Gap to published 95.11: **3.12 points**. Six independent levers
 differentiable relaxation) fail to
 escape the val-91.44 basin; it attracts every local method tried.
 
+## Generalization: KMNIST (Kuzushiji, 10 classes)
+
+| bytes | ceiling val | ceiling test | val | test | shift 1px | shift 3px |
+|---|---|---|---|---|---|---|
+| 154 | 82.05 | 66.37 | 70.89 | 52.57 | 50.40 | 39.27 |
+| 198 | 88.38 | — | 77.58 | 65.07 | 62.14 | 46.39 |
+
+KMNIST train/test distribution shift is large even for raw-pixel
+linear models (val 80.87 -> test 68.73), so within-train validation
+selection overestimates test accuracy here by ~18 points. On MNIST
+and Fashion-MNIST val/test agree within ~1 point. Protocol lesson:
+report the ceiling's val->test gap alongside any searched program.
+
 ## Snap quality by generator (57 features, test, research comparison)
 
 Magnitude-aware snap, MNIST: mod89 45.95, cos 39.13, sin2 31.51,

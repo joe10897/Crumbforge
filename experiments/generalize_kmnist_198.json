@@ -1,0 +1,13 @@
+[
+  {
+    "dataset": "kmnist",
+    "features": 100,
+    "bytes": 198,
+    "ceiling_val": 88.38,
+    "val_acc": 77.58,
+    "test_acc": 65.07,
+    "program": "from numpy import*\nd=gradient\np=argmin([*b\"dMB[#zaVCx-2^.4-4=Y|R!I6c!Oa]~4TTHQN_Py?hy{!I[(&!+6FqTJEX0~^xgsji'K=;N?65dty~;_=jbEJO$>|.x|Z-|%^k2fk\"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:100])",
+    "test_shift1px": 62.14,
+    "test_shift3px": 46.39
+  }
+]

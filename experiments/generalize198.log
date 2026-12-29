@@ -1,0 +1,11 @@
+kmnist (60000, 28, 28) (10000, 28, 28)
+K=100 restart0-magnitude: val 75.83 (98s)
+K=100 restart1-direction: val 76.98 (108s)
+K=100 restart2-magnitude: val 73.19 (74s)
+K=100 restart3-direction: val 75.44 (105s)
+K=100 restart4-magnitude: val 75.29 (86s)
+K=100 restart5-direction: val 77.02 (107s)
+K=100 cross0: val 76.98
+K=100 cross1: val 77.58
+K=100 cross2: val 77.42
+RESULT {"dataset": "kmnist", "features": 100, "bytes": 198, "ceiling_val": 88.38, "val_acc": 77.58, "test_acc": 65.07, "test_shift1px": 62.14, "test_shift3px": 46.39}

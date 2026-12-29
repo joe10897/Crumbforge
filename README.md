@@ -1,5 +1,7 @@
 # CrumbForge
 
+![crumbforge — 154 bytes, 91.99% MNIST](assets/hero.png)
+
 **Search for ultra-compact classifier programs — a few hundred bytes, weights included.**
 
 In December 2026, Miles Cranmer published a 154-byte Python program that
